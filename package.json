@@ -1,6 +1,6 @@
 {
-  "name": "url-signer-js",
-  "version": "1.0.0",
+  "name": "@ioriver/url-signer-js",
+  "version": "3.4.0",
   "description": "A Node.js library for generating signed URLs",
   "main": "urlSigner.js",
   "scripts": {
